@@ -39,7 +39,7 @@ WordPress + выбранная тема + Gutenberg/одна библиотек�
 | Доставка | СДЭК / Деловые Линии | Кандидаты из пользовательского исследования; модуль и сценарий не выбраны |
 | CRM | CRM-интеграция | Упомянута в первоначальном плане без названия конкретной системы |
 | SEO, кэш, безопасность, backup/migration, cookie consent | Конкретные расширения не выбраны | Не включать в список утверждённых зависимостей |
-| Демо-импорт | OCDI; Easy Demo Importer; Advanced Import + Advanced Export; Kadence Starter Templates | Кандидаты; не выбраны. Kadence Starter Templates привязан к Kadence Theme/ecosystem |
+| Демо-импорт | OCDI; Easy Demo Importer; Advanced Import + Advanced Export; Kadence Starter Templates | Кандидаты; не выбраны. Kadence Starter Templates привязан к Kadence Theme и экосистеме Kadence |
 
 Названия Cyr-To-Lat, Rank Math, Yoast SEO, WP Super Cache, LiteSpeed Cache, Duplicator, All-in-One WP Migration, One Click Demo Import и B2BKing были добавлены в предыдущей редакции документации без подтверждения исходными материалами пользователя. Они не являются утверждёнными компонентами и не входят в текущий стек.
 
