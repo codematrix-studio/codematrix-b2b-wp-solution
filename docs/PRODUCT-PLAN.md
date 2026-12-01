@@ -275,7 +275,7 @@ Solution отвечает за согласованный состав комп�
 | Репозиторий | Ответственность |
 |---|---|
 | `codematrix-b2b-wp-solution` | Сборка, конфигурация, тема, демо, установка и документация |
-| `codematrix-b2b-wp-woocommerce` | Собственная B2B-бизнес-логика |
+| `codematrix-b2b-wp-woocommerce` | Собственная B2B-бизнес-логика; черновик требований: [docs/FEATURE-SPECIFICATION.md](https://github.com/codematrix-studio/codematrix-b2b-wp-woocommerce/blob/main/docs/FEATURE-SPECIFICATION.md) |
 | `wordpress-quickstart` | Внутренняя стартовая основа WordPress |
 
 ## 13. Открытые решения
