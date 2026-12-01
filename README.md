@@ -83,6 +83,7 @@ DaData и Telegram — интеграции с внешними API, а не о�
 - [Архитектура](docs/ARCHITECTURE.md)
 - [Дорожная карта](docs/ROADMAP.md)
 - [Модель распространения и поддержки](docs/DISTRIBUTION-AND-SUPPORT.md)
+- [Концепция развития WordPress-направления](docs/STRATEGY-CONCEPT.md)
 
 ## Принципы
 
