@@ -103,6 +103,8 @@ WordPress + выбранная тема + Gutenberg/одна библиотек�
 
 ### CodeMatrix B2B WP WooCommerce
 
+Подробный черновик функциональных требований находится в [docs/FEATURE-SPECIFICATION.md](https://github.com/codematrix-studio/codematrix-b2b-wp-woocommerce/blob/main/docs/FEATURE-SPECIFICATION.md). Документ описывает планируемые модули, но не свидетельствует об их реализации.
+
 - компании, реквизиты и подразделения;
 - связь пользователей с компаниями;
 - роли и разрешения;
