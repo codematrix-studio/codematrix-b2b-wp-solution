@@ -82,6 +82,7 @@ DaData и Telegram — интеграции с внешними API, а не о�
 - [План продукта](docs/PRODUCT-PLAN.md)
 - [Архитектура](docs/ARCHITECTURE.md)
 - [Дорожная карта](docs/ROADMAP.md)
+- [Модель распространения и поддержки](docs/DISTRIBUTION-AND-SUPPORT.md)
 
 ## Принципы
 
