@@ -1,7 +1,7 @@
 # План продукта CodeMatrix B2B WP Solution
 
 - **Продукт:** CodeMatrix B2B WP Solution
-- **Платформа:** WordPress + WooCommerce
+- **Платформа:** WordPress; WooCommerce используется в профиле интернет-магазина
 - **Статус:** проектирование
 - **Актуализация:** 1 декабря 2026 года
 
@@ -55,10 +55,8 @@ Solution отвечает за согласованный состав комп�
 | CMS | WordPress | Основа сайта |
 | Интернет-магазин | WooCommerce | Обязательная основа: товары, корзина, checkout и заказы |
 | B2B | CodeMatrix B2B WP WooCommerce | Собственный плагин в отдельном репозитории; не копировать его исходники в Solution |
-| Тема | Blocksy | Кандидат для сравнительного тестирования |
-| Тема | Kadence | Альтернатива Blocksy; выбрать одну тему |
-| Блоки | Kadence Blocks | Кандидат |
-| Блоки | Spectra | Альтернатива Kadence Blocks; выбрать один набор |
+| Тема | WPBox, Root/Reboot, Blocksy, Kadence | Кандидаты из исследования; выбрать тему или профиль темы |
+| Блоки | Kadence Blocks, Spectra, Gutenberg | Кандидаты; выбрать один набор либо стандартный редактор |
 | DaData | DaData API | Внешний API для подсказок/поиска организации по ИНН; ключ задаёт владелец магазина |
 | Telegram | Telegram Bot API | Внешний API для уведомлений менеджеров; нужны bot token и chat ID |
 
