@@ -32,7 +32,7 @@
 - [ ] Сравнить Kadence Blocks, Spectra и чистый Gutenberg.
 - [ ] Для корпоративного профиля сравнить Contact Form 7, WPForms и Fluent Forms на формах с вложениями и интеграциями.
 - [ ] Оценить Calculated Fields Form для расчётных сценариев.
-- [ ] Для B2B-профиля сравнить собственный плагин с B2BKing, Wholesale Suite и WholesaleX; не устанавливать конкурирующие движки вместе.
+- [ ] Зафиксировать и проверить границы собственной реализации, основанной на исходной кодовой базе B2BKing; сравнивать её с рыночными альтернативами Wholesale Suite и WholesaleX только при необходимости. Не подключать отдельный B2BKing или конкурирующие B2B-движки в сборку.
 - [ ] Проверить Saphali и WooCommerce PDF Invoices на предмет российских функций, пересечений и качества документов.
 - [ ] Сравнить Rank Math и Yoast SEO; отдельно решить вопрос Cyr-To-Lat.
 - [ ] Проверить варианты миграции Duplicator/All-in-One WP Migration и Composer/Bedrock/WP-CLI.
