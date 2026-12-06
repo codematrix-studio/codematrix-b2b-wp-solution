@@ -21,7 +21,7 @@ Solution отвечает за согласованный состав комп�
 2. **Исследование российского рынка:** пользовательский материал с двумя сценариями (оптовый B2B-портал и корпоративный сайт под заявки/КП), конкретными кандидатами тем, плагинов, интеграций и способов упаковки.
 3. **Решения, которые ещё предстоит принять:** конкретный стек, лицензии, версии, совместимость и состав базового пакета. Кандидат из исследования не считается выбранной зависимостью.
 
-Предыдущая редакция ошибочно исключила часть названий из исследования. Теперь B2BKing, Wholesale Suite, WholesaleX, Saphali, WooCommerce PDF Invoices, CDEKDelivery, Contact Form 7, WPForms, Fluent Forms, Calculated Fields Form, Rank Math, Yoast SEO, Cyr-To-Lat, Duplicator и All-in-One WP Migration учитываются как кандидаты, перечисленные в пользовательском материале, но не как уже выбранные компоненты.
+Предыдущая редакция ошибочно исключила часть названий из исследования. B2BKing учитывается отдельно как исходная кодовая база собственной реализации CodeMatrix B2B, а не как сторонняя зависимость сборки. Wholesale Suite, WholesaleX, Saphali, WooCommerce PDF Invoices, CDEKDelivery, Contact Form 7, WPForms, Fluent Forms, Calculated Fields Form, Rank Math, Yoast SEO, Cyr-To-Lat, Duplicator и All-in-One WP Migration учитываются как кандидаты из пользовательского материала, но не как уже выбранные компоненты.
 
 ### Концепция развития WordPress-направления
 
